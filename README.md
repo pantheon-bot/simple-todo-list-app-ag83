@@ -29,6 +29,12 @@ This template uses TiDB Cloud Serverless with the following stack:
 
 The database connection requires TLS 1.2+ for secure communication with TiDB Cloud. See `src/lib/db/db.ts` for the connection configuration.
 
+## Todo list feature
+
+- UI: Home page renders the todo list and creation form.
+- API: `GET /api/todos`, `POST /api/todos`, `PATCH /api/todos/[id]`.
+- Migration: `npm run migrate` (requires `DATABASE_URL` in your environment) to create the `todos` table and migration tracking table.
+
 ## Learn More
 
 To learn more about this template, take a look at the following resources:
